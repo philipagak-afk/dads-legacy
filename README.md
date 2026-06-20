@@ -26,9 +26,6 @@ A Father's Day tribute website created to celebrate my dad and showcase my front
 
 https://dads-legacy-lyart.vercel.app
 
-## 📸 Screenshots
-
-(Add screenshots here)
 
 ## 👨‍💻 Author
 
